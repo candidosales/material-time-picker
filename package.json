@@ -14,8 +14,8 @@
     "lib:build:prod": "ng build material-time-picker --configuration production",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "lib:publish": "cd dist/material-time-picker && npm publish",
-    "lib:publishNpm": "npm run lib:build:prod && npm run lib:publish"
+    "lib:publish": "cd dist/material-time-picker && bun publish",
+    "lib:publishNpm": "bun run lib:build:prod && bun run lib:publish"
   },
   "private": true,
   "dependencies": {
@@ -59,5 +59,6 @@
   },
   "bugs": {
     "url": "https://github.com/candidosales/material-time-picker/issues"
-  }
+  },
+  "packageManager": "bun@1.5.0"
 }
